@@ -1,0 +1,21 @@
+.nimble-hint {
+  position: absolute;
+  z-index: 999999;
+  min-width: 160px;
+  max-width: 320px;
+  padding: 6px;
+  border-radius: 8px;
+  background: white;
+  color: #0f172a;
+  box-shadow: 0 4px 8px rgba(2,6,23,0.24);
+  border: 1px solid rgba(2,6,23,0.06);
+  transition: opacity .14s, transform .16s;
+  opacity: 0.0;
+  transform: translateY(6px);
+  pointer-events: none;
+  touch-action: none;
+}
+.nimble-hint-visible { opacity: 0.85; transform: translateY(0); pointer-events: auto; touch-action: manipulation;}
+/* allow interactive content inside hint */
+.nimble-hint a { color: #075985; text-decoration: underline; }
+.nimble-hint button { border: none; background: #0ea5a4; color: white; padding:6px 10px; border-radius:6px; cursor:pointer; }
